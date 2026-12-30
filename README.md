@@ -1,18 +1,38 @@
-StudyFlow
+# StudyFlow
 
-StudyFlow is a free and open-source study planner designed to help students organize their daily tasks and improve productivity.
+StudyFlow is a free, open-source study planner designed to help students organize tasks and track their progress through a clean, simple interface.
 
-Features
+## Features
 
-* Task management
-* Study planning
-* Progress tracking
-* Simple and user-friendly interface
+- Add study tasks with a priority level.
+- Mark tasks as completed.
+- Filter tasks by all, to-do, and completed.
+- View task totals and completion progress.
+- Automatically save tasks in the browser using local storage.
+- Responsive layout for desktop, tablet, and mobile.
 
-Goal
+## Getting started
 
-The goal of StudyFlow is to make studying easier and more organized for everyone.
+1. Download or clone this repository.
+2. Open `index.html` in a modern web browser.
+3. Add your first study task.
 
-License
+No build tools or installation are required.
 
-MIT License
+## Project structure
+
+- `index.html` — page structure and accessible controls.
+- `style.css` — responsive visual design.
+- `script.js` — task management, filters, progress, and local storage.
+
+## Privacy
+
+Tasks are stored locally in the browser on the device where the app is used. The app does not send task data to a server.
+
+## Contributing
+
+Contributions are welcome. You can suggest improvements, report bugs, or submit a pull request with a clear description of your changes.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).

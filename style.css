@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#25243a;background:#f6f5fb;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 8% 5%,#ece9ff 0,transparent 30%),#f7f7fb}
+.app{width:min(850px,calc(100% - 32px));margin:54px auto}
+.top{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:30px}
+.eyebrow{font-size:10px;letter-spacing:2px;font-weight:700;color:#8985a7;margin:0 0 9px}
+h1,h2{font-family:Manrope,sans-serif;margin:0}
+h1{font-size:42px;letter-spacing:-2px}h1 span{color:#8b7cf6}
+.subtitle{margin:5px 0 0;color:#88869b}.date{color:#77758d;font-size:13px;padding-bottom:7px}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stat,.progress-card,.tasks-card{background:#fff;border:1px solid #eeedf5;border-radius:18px;box-shadow:0 8px 30px #30245c08}
+.stat{padding:19px 22px}.stat-label{display:block;color:#89879b;font-size:12px;margin-bottom:8px}.stat strong{font:800 27px Manrope}
+.progress-card{padding:20px 22px;margin:15px 0 22px}
+.progress-heading{display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:#5d5a74;margin-bottom:12px}
+.progress-track{height:8px;background:#efedf7;border-radius:20px;overflow:hidden}
+#progress-bar{height:100%;width:0;background:linear-gradient(90deg,#8b7cf6,#b6a8ff);border-radius:20px;transition:width .25s}
+.tasks-card{padding:25px}
+.section-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+h2{font-size:22px;letter-spacing:-.7px}.task-count{font-size:12px;color:#8b899d;background:#f6f5fa;padding:7px 11px;border-radius:20px}
+form{display:flex;gap:9px}input,select{font:inherit;border:1px solid #e8e6f0;border-radius:10px;padding:12px;color:#35334a;background:#fff;min-width:0}
+input{flex:1}input:focus,select:focus{outline:2px solid #c9c1ff;border-color:transparent}
+form button{border:0;border-radius:10px;background:#8272ed;color:white;font:600 13px 'DM Sans';padding:0 17px;cursor:pointer}
+form button span{font-size:18px;margin-left:5px}
+.filters{display:flex;gap:7px;margin:22px 0 12px}.filter{border:0;background:transparent;padding:7px 12px;border-radius:8px;color:#858298;font:600 12px 'DM Sans';cursor:pointer}.filter.active{background:#f0edff;color:#7160db}
+.task-list{list-style:none;padding:0;margin:0}.task{display:flex;align-items:center;gap:12px;padding:14px 3px;border-top:1px solid #f0eff5}
+.task input[type=checkbox]{width:17px;height:17px;accent-color:#8171ed;flex:none}
+.task-name{flex:1;font-size:14px;overflow-wrap:anywhere}.task.done .task-name{text-decoration:line-through;color:#aaa7b7}
+.priority{font-size:10px;padding:5px 8px;border-radius:20px;background:#f3f2f7;color:#77748a}.priority.High{background:#fff0ee;color:#d36a60}.priority.Low{background:#eef7f1;color:#538b68}
+.delete{border:0;background:transparent;color:#aaa6b7;font-size:18px;cursor:pointer;padding:3px 7px}.delete:hover{color:#d36a60}
+.empty{text-align:center;color:#aaa7b7;font-size:13px;padding:23px 0 8px}
+footer{display:flex;justify-content:space-between;color:#aaa7b7;font-size:11px;padding:20px 4px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:600px){.app{margin:30px auto}.top{align-items:flex-start;gap:12px}h1{font-size:35px}.date{text-align:right;font-size:11px}.summary{gap:8px}.stat{padding:14px 12px}.stat strong{font-size:23px}.tasks-card{padding:18px}form{flex-wrap:wrap}form input{flex-basis:100%}form select{flex:1}form button{min-height:42px}footer{gap:10px;flex-direction:column}}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A free, simple study planner for organizing tasks and tracking progress.">
+  <title>StudyFlow — Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div>
+        <p class="eyebrow">YOUR PERSONAL STUDY SPACE</p>
+        <h1>StudyFlow<span>.</span></h1>
+        <p class="subtitle">Make room for what matters.</p>
+      </div>
+      <div class="date" id="today"></div>
+    </header>
+
+    <section class="summary" aria-label="Study summary">
+      <article class="stat"><span class="stat-label">Total tasks</span><strong id="total">0</strong></article>
+      <article class="stat"><span class="stat-label">Completed</span><strong id="completed">0</strong></article>
+      <article class="stat"><span class="stat-label">Progress</span><strong id="percent">0%</strong></article>
+    </section>
+
+    <section class="progress-card">
+      <div class="progress-heading"><span>Today's progress</span><span id="progress-label">0 of 0 completed</span></div>
+      <div class="progress-track"><div id="progress-bar"></div></div>
+    </section>
+
+    <section class="tasks-card">
+      <div class="section-heading">
+        <div><p class="eyebrow">STAY ON TRACK</p><h2>Your tasks</h2></div>
+        <span class="task-count" id="task-count">0 tasks</span>
+      </div>
+      <form id="task-form">
+        <label class="sr-only" for="task-input">New task</label>
+        <input id="task-input" maxlength="100" placeholder="What do you need to study?" required>
+        <select id="priority" aria-label="Task priority">
+          <option value="Normal">Normal</option>
+          <option value="High">High priority</option>
+          <option value="Low">Low priority</option>
+        </select>
+        <button type="submit">Add task <span aria-hidden="true">+</span></button>
+      </form>
+      <div class="filters" role="group" aria-label="Filter tasks">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="active">To do</button>
+        <button class="filter" data-filter="done">Completed</button>
+      </div>
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty" class="empty">No tasks here yet. Add one to get started ✨</p>
+    </section>
+    <footer>Made to make studying feel a little simpler. <span>StudyFlow · Open source</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
